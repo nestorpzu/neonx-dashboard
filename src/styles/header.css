@@ -30,7 +30,11 @@
     font-size: 1.25rem;
     font-weight: 800;
     letter-spacing: 0.2rem;
-    color: var(--texto);
+    color: var(--acento);
+}
+
+.header-subtitulo{
+    margin: 0.1rem 0 0;
 }
 
 .header-reloj {

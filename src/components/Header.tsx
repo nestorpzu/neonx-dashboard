@@ -1,6 +1,6 @@
 import '../styles/header.css'
 import { useEffect, useState } from 'react';
-import logo from '../assets/neon.svg'
+import logo from '../assets/logo.svg'
 
 
 function Header(){
@@ -11,7 +11,7 @@ function Header(){
         // Creamos un interval para actualizar la hora cada segundo.
         const intervalo = setInterval(() => {
         setHora(new Date().toLocaleTimeString('es-ES'));
-        }, 1000); 
+        }, 1000);  // ms
 
         // Limpieza: se ejecuta al desmontar el componente.
         // Sin esto, el interval seguiría vivo para siempre.
@@ -21,9 +21,10 @@ function Header(){
     return (
         <header className="header">
             <div className="header-marca">
-                <img className="header-logo" src = {logo} alt = "Logo de NeonX" />
+                <img className="header-logo" src = {logo} alt = "Logo de RIFTGUIDE" />
                 <div>
-                    <h1 className="header-nombre">NeonX</h1>
+                    <h1 className="header-nombre">RIFTGUIDE</h1>
+                    <h4 className="header-subtitulo">Tu camino hacia la grieta</h4>
                 </div>
             </div>
             <div className="header-reloj">

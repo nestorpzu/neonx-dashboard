@@ -15,7 +15,7 @@ function Incidencias () {
         setError('')
         try{
             setIncidencias(await getIncidencias())
-        } catch (e) {
+        } catch (e) {   
             setError (e instanceof Error ? e.message : 'Error desconocido')
         } finally {
             setCargando(false)

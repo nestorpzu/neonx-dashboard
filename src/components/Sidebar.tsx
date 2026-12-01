@@ -17,7 +17,7 @@ const ICONOS: Record<Seccion, string> = {
 function Sidebar ({ seccion, onSeleccionar }: SidebarProps) {
     return (
         <aside className="sidebar">
-            <h2 className="sidebar-titulo">Secciones</h2>
+            <h2 className="sidebar-titulo">Explorar</h2>
 
             <nav className="sidebar-nav" aria-label="Secciones de la aplicación">
                 {PESTANAS.map((pestana) =>(

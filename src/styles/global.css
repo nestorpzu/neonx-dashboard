@@ -1,7 +1,7 @@
 :root {
   color-scheme: dark;
 
-  --fondo: #0a1020;
+  --fondo: #090F19;
 
   --superficie: #121b2e;
   --superficie-2: #18243c;
@@ -12,7 +12,7 @@
   --texto: #e9eff8;
   --texto-suave: #8fa1bd;
 
-  --acento: #22d3ee;
+  --acento: #C8AA6E;
   --acento-2: #e879f9;
   
   --sombra: 0 8px 24px rgba(2, 6, 23, 0.45);
